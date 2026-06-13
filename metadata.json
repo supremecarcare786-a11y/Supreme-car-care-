@@ -1,0 +1,6 @@
+{
+  "name": "Supreme Car Care",
+  "description": "Multi-brand premium car workshop. Explore services, get AI-powered vehicle diagnostics, submit inquiries, and book appointments with instant WhatsApp notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
